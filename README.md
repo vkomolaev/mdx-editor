@@ -1,0 +1,64 @@
+# MDX Editor for WebStorm
+
+MDX editing with accurate checks and a preview of the real page.
+
+This repository is for documentation and bug reports. It does not contain the plugin's source code.
+
+## Features
+
+- **Checks:** broken imports, wrong types and syntax errors. Path aliases from `tsconfig.json` and Docusaurus syntax (`{#heading-id}` and `<!-- comments -->`) work with no setup.
+- **Highlighting:** Markdown, JSX, `import`/`export` and expressions in one file.
+- **Navigation and completion:** for imported components and their props.
+- **Preview:** the real Docusaurus, Next.js or Astro page next to your code. The plugin uses your running dev server or starts one.
+
+## Requirements
+
+- WebStorm 2026.3 or newer. Other JetBrains IDEs are not tested or supported.
+- Node.js 22 or newer, installed locally. Node.js in WSL or Docker is not supported.
+- JetBrains' official MDX plugin must be disabled: the two cannot run together.
+
+## Getting started
+
+1. In **Settings | Plugins**, disable JetBrains' official MDX plugin if you have it.
+2. Install MDX Editor and restart the IDE.
+3. Open an `.mdx` file and trust the project when asked.
+4. For the preview, choose **Editor and Preview** in the top-right corner of the editor.
+5. Save the file to update the page in the preview.
+
+**Already installed both plugins and see "Plugin error"?** Disable the official one, make sure MDX Editor is enabled, and restart the IDE.
+
+## FAQ
+
+### The checks do not work
+
+Look at the message above the editor. It appears when the project is not trusted, or when Node.js is missing or older than version 22. Use its **Configure Node.js…** link to choose another version.
+
+### The preview shows plain Markdown instead of my page
+
+The project must be trusted, and the file must be a page of the site:
+
+- **Docusaurus:** docs, blog and pages
+- **Next.js:** `app/**/page.mdx` and `pages/**`, with or without `src/`
+- **Astro:** `src/pages/**`, and `src/content/docs/**` for Starlight
+
+Pages with parameters, such as `[slug]`, are not detected.
+
+The plugin looks for the site in the file's folder and the folders above it. If your `docs/` folder is next to the site folder, the page is not found. You can set **Server address** to open the site itself in the preview and go to the page from there.
+
+### The preview fails to start or opens the wrong server
+
+Open **Settings | Languages & Frameworks | MDX**. Set **Server address** to use a specific server, or **Start command** if your site needs its own command, such as `yarn dev`.
+
+### A typo in an `.astro` import is not reported
+
+Imports of `.astro` files are supported, but a wrong path to an `.astro` file is not reported yet.
+
+## Report a problem
+
+Open an issue in this repository and include:
+
+- your WebStorm, Node.js and plugin versions
+- the framework and its version
+- a small `.mdx` example that shows the problem
+
+Issues are public, so please remove private code.
