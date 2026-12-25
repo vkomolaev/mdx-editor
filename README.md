@@ -70,7 +70,12 @@ The plugin collects no data and sends no telemetry. Checks run on your computer.
 
 ## License
 
-MDX Editor is a paid plugin, covered by its [End User License Agreement](EULA.md). Without a license, highlighting and a simple Markdown preview keep working.
+MDX Editor is free to install. Some features need a paid license:
+
+- **Free:** highlighting and a simple Markdown preview
+- **Paid:** import, type and syntax checks, completion, go to definition and the preview of the real page
+
+The plugin is covered by its [End User License Agreement](EULA.md).
 
 ## Report a problem
 
