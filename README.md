@@ -2,6 +2,8 @@
 
 MDX editing with accurate checks and a preview of the real page.
 
+![The real site page next to the MDX code](screenshots/2-preview.png)
+
 This repository is for documentation and bug reports. It does not contain the plugin's source code.
 
 ## Features
@@ -10,6 +12,15 @@ This repository is for documentation and bug reports. It does not contain the pl
 - **Highlighting:** Markdown, JSX, `import`/`export` and expressions in one file.
 - **Navigation and completion:** for imported components and their props.
 - **Preview:** the real Docusaurus, Next.js or Astro page next to your code. The plugin uses your running dev server or starts one.
+
+<details>
+<summary>See checks and completion</summary>
+
+![A wrong import path and a misspelled property are underlined](screenshots/1-checks.png)
+
+![Completion of component props](screenshots/3-completion.png)
+
+</details>
 
 ## Requirements
 
@@ -52,6 +63,14 @@ Open **Settings | Languages & Frameworks | MDX**. Set **Server address** to use 
 ### A typo in an `.astro` import is not reported
 
 Imports of `.astro` files are supported, but a wrong path to an `.astro` file is not reported yet.
+
+## Privacy
+
+The plugin collects no data and sends no telemetry. Checks run on your computer. The preview opens your site from your dev server, and the site itself can make its own network requests.
+
+## License
+
+MDX Editor is a paid plugin, covered by its [End User License Agreement](EULA.md). Without a license, highlighting and a simple Markdown preview keep working.
 
 ## Report a problem
 
