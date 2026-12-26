@@ -2,6 +2,8 @@
 
 MDX editing with accurate checks and a preview of the real page.
 
+**[Install from JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37753-mdx-editor)**
+
 ![The real site page next to the MDX code](screenshots/2-preview.png)
 
 This repository is for documentation and bug reports. It does not contain the plugin's source code.
@@ -31,7 +33,7 @@ This repository is for documentation and bug reports. It does not contain the pl
 ## Getting started
 
 1. In **Settings | Plugins**, disable JetBrains' official MDX plugin if you have it.
-2. Install MDX Editor and restart the IDE.
+2. Install [MDX Editor](https://plugins.jetbrains.com/plugin/37753-mdx-editor) from the **Marketplace** tab and restart the IDE.
 3. Open an `.mdx` file and trust the project when asked.
 4. For the preview, choose **Editor and Preview** in the top-right corner of the editor.
 5. Save the file to update the page in the preview.
