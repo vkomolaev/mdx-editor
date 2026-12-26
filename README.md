@@ -86,3 +86,7 @@ Open an issue in this repository and include:
 - a small `.mdx` example that shows the problem
 
 Issues are public, so please remove private code.
+
+---
+
+Also by the same author: [Shader Web for WebStorm](https://github.com/vkomolaev/shader-web)
