@@ -1,0 +1,66 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happens, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Small .mdx example that shows the problem
+      render: mdx
+    validations:
+      required: true
+  - type: input
+    id: ide
+    attributes:
+      label: WebStorm version
+      placeholder: 2026.3.2
+    validations:
+      required: true
+  - type: input
+    id: plugin
+    attributes:
+      label: MDX Editor version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version
+      placeholder: 22.12.0
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [macOS, Windows, Linux]
+    validations:
+      required: true
+  - type: dropdown
+    id: framework
+    attributes:
+      label: Framework
+      options: [Docusaurus, Next.js, Astro, Starlight, Other or none]
+    validations:
+      required: true
+  - type: input
+    id: framework-version
+    attributes:
+      label: Framework version
+      placeholder: 3.9.0
+    validations:
+      required: false
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Private code
+      options:
+        - label: This issue is public. I removed private code from it.
+          required: true

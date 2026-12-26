@@ -2,11 +2,14 @@
 
 MDX editing with accurate checks and a preview of the real page.
 
+Highlighting and a simple Markdown preview are free. Checks, completion and the real page preview require a paid license.
+
 **[Install from JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37753-mdx-editor)**
 
 ![The real site page next to the MDX code](screenshots/2-preview.png)
 
-This repository is for documentation and bug reports. It does not contain the plugin's source code.
+> [!NOTE]
+> This repository is for documentation and bug reports. It does not contain the plugin's source code. Found a bug? [Open an issue](https://github.com/vkomolaev/mdx-editor/issues/new/choose).
 
 ## Features
 
@@ -14,6 +17,20 @@ This repository is for documentation and bug reports. It does not contain the pl
 - **Highlighting:** Markdown, JSX, `import`/`export` and expressions in one file.
 - **Navigation and completion:** for imported components and their props.
 - **Preview:** the real Docusaurus, Next.js or Astro page next to your code. The plugin uses your running dev server or starts one.
+
+For example, both typos here are underlined:
+
+```mdx
+import { Button } from '@/components/Buton'
+import { items } from '@/data'
+
+The first plan is {items[0].nmae}.
+
+<Button>Read the docs</Button>
+```
+
+- `'@/components/Buton'`: there is no such file. The `@/` alias comes from `tsconfig.json`.
+- `nmae`: `Property 'nmae' does not exist on type '{ id: number; name: string; }'`.
 
 <details>
 <summary>See checks and completion</summary>
@@ -28,7 +45,9 @@ This repository is for documentation and bug reports. It does not contain the pl
 
 - WebStorm 2026.3 or newer. Other JetBrains IDEs are not tested or supported.
 - Node.js 22 or newer, installed locally. Node.js in WSL or Docker is not supported.
-- JetBrains' official MDX plugin must be disabled: the two cannot run together.
+
+> [!IMPORTANT]
+> Disable JetBrains' official MDX plugin first: the two cannot run together.
 
 ## Getting started
 
@@ -76,14 +95,19 @@ If the plugin crashes or freezes the IDE, the IDE can send an error report (stac
 
 MDX Editor is free to install. Some features need a paid license:
 
-- **Free:** highlighting and a simple Markdown preview
-- **Paid:** import, type and syntax checks, completion, go to definition and the preview of the real page
+| Feature | Free | Paid |
+| --- | :-: | :-: |
+| Highlighting | ✓ | ✓ |
+| Simple Markdown preview | ✓ | ✓ |
+| Import, type and syntax checks | – | ✓ |
+| Completion and go to definition | – | ✓ |
+| Preview of the real page | – | ✓ |
 
 The plugin is covered by its [End User License Agreement](EULA.md).
 
 ## Report a problem
 
-Open an issue in this repository and include:
+[Open an issue](https://github.com/vkomolaev/mdx-editor/issues/new/choose) and include:
 
 - your WebStorm, Node.js and plugin versions
 - the framework and its version
