@@ -68,7 +68,9 @@ Imports of `.astro` files are supported, but a wrong path to an `.astro` file is
 
 ## Privacy
 
-The plugin collects no data and sends no telemetry. Checks run on your computer. The preview opens your site from your dev server, and the site itself can make its own network requests.
+The plugin itself sends no telemetry. Checks run on your computer. The preview opens your site from your dev server, and the site itself can make its own network requests.
+
+If the plugin crashes or freezes the IDE, the IDE can send an error report (stack trace or thread dumps, OS, IDE and plugin versions) to JetBrains Marketplace, where the plugin's author can read it. It is sent automatically only if you enabled automatic error reports in the IDE; otherwise the IDE asks you first.
 
 ## License
 
