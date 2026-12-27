@@ -43,7 +43,7 @@ The first plan is {items[0].nmae}.
 
 ## Requirements
 
-- WebStorm 2026.3 or newer. Other JetBrains IDEs are not tested or supported.
+- WebStorm 2026.3 or newer, or another JetBrains IDE 2026.3+ with the JavaScript and Node.js plugins (except Rider). Tested in WebStorm and IntelliJ IDEA.
 - Node.js 22 or newer, installed locally. Node.js in WSL or Docker is not supported.
 
 > [!IMPORTANT]
