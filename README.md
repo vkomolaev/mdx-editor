@@ -65,13 +65,28 @@ The first plan is {items[0].nmae}.
 4. For the preview, choose **Editor and Preview** in the top-right corner of the editor.
 5. Save the file to update the page in the preview.
 
-**Already installed both plugins and see "Plugin error"?** Disable the official one, make sure MDX Editor is enabled, and restart the IDE.
+### "Plugin error" after installation
+
+If the official plugin is still enabled, MDX Editor does not start, and the IDE shows this message in **Notifications**:
+
+> Plugin 'MDX Editor' is not compatible with the IDE because the IDE contains plugin 'mdx.js' which conflicts with the plugin
+
+`mdx.js` is JetBrains' official **MDX** plugin. To fix it:
+
+1. Click **Open plugin manager** in the message. Do not click **Disable MDX Editor**: it turns off this plugin, not the official one.
+2. The list shows only MDX Editor because the search field contains `/invalid`. Replace it with `mdx`.
+3. Under **Installed**, turn off **MDX** by JetBrains and leave **MDX Editor** on.
+4. Click **OK** and restart the IDE.
 
 ## FAQ
 
 ### The checks do not work
 
 Look at the message above the editor. It appears when the project is not trusted, or when Node.js is missing or older than version 22. Use its **Configure Node.js…** link to choose another version.
+
+### Are Astro components checked?
+
+Only the import path of an `.astro` file is checked. The props of Astro components are not.
 
 ### The preview shows plain Markdown instead of my page
 
@@ -81,17 +96,15 @@ The project must be trusted, and the file must be a page of the site:
 - **Next.js:** `app/**/page.mdx` and `pages/**`, with or without `src/`
 - **Astro:** `src/pages/**`, and `src/content/docs/**` for Starlight
 
-Pages with parameters, such as `[slug]`, are not detected.
+The plugin looks for the site in the file's folder and the folders above it. A Docusaurus site next to your `docs/` folder is found too, if its config contains the path as a string: `path: '../docs'` or `path: path.resolve(__dirname, '../docs')`. If your config builds the path in another way, set **Server address** to open the site itself in the preview and go to the page from there.
 
-The plugin looks for the site in the file's folder and the folders above it. If your `docs/` folder is next to the site folder, the page is not found. You can set **Server address** to open the site itself in the preview and go to the page from there.
+### The preview asks for a page address
+
+A Next.js or Astro page with parameters, such as `app/[locale]/about/page.mdx`, has no single address. Type the real one, for example `/en/about`, without the base path, and press Enter. The plugin remembers it for the project. You can change it at any time in the field above the page.
 
 ### The preview fails to start or opens the wrong server
 
 Open **Settings | Languages & Frameworks | MDX**. Set **Server address** to use a specific server, or **Start command** if your site needs its own command, such as `yarn dev`.
-
-### A typo in an `.astro` import is not reported
-
-Imports of `.astro` files are supported, but a wrong path to an `.astro` file is not reported yet.
 
 ## Privacy
 
