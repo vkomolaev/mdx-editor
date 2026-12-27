@@ -1,8 +1,8 @@
-# MDX Editor for WebStorm
+# MDX Editor for JetBrains IDEs
 
-MDX editing with accurate checks and a preview of the real page.
+MDX editing for WebStorm, IntelliJ IDEA and other JetBrains IDEs with accurate checks and a preview of the real page.
 
-Highlighting and a simple Markdown preview are free. Checks, completion and the real page preview require a paid license.
+Highlighting, formatting and a simple Markdown preview are free. Checks, completion and the real page preview require a paid license.
 
 **[Install from JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37753-mdx-editor)**
 
@@ -15,6 +15,7 @@ Highlighting and a simple Markdown preview are free. Checks, completion and the 
 
 - **Checks:** broken imports, wrong types and syntax errors. Path aliases from `tsconfig.json` and Docusaurus syntax (`{#heading-id}` and `<!-- comments -->`) work with no setup.
 - **Highlighting:** Markdown, JSX, `import`/`export` and expressions in one file.
+- **Formatting:** Reformat Code aligns tables and lists and leaves components, expressions and `import`/`export` as they are. Available since 1.0.2.
 - **Navigation and completion:** for imported components and their props.
 - **Preview:** the real Docusaurus, Next.js or Astro page next to your code. The plugin uses your running dev server or starts one.
 
@@ -38,6 +39,13 @@ The first plan is {items[0].nmae}.
 ![A wrong import path and a misspelled property are underlined](screenshots/1-checks.png)
 
 ![Completion of component props](screenshots/3-completion.png)
+
+</details>
+
+<details>
+<summary>See formatting</summary>
+
+![An MDX page before and after Reformat Code](screenshots/4-reformat.png)
 
 </details>
 
@@ -98,6 +106,7 @@ MDX Editor is free to install. Some features need a paid license:
 | Feature | Free | Paid |
 | --- | :-: | :-: |
 | Highlighting | ✓ | ✓ |
+| Formatting | ✓ | ✓ |
 | Simple Markdown preview | ✓ | ✓ |
 | Import, type and syntax checks | – | ✓ |
 | Completion and go to definition | – | ✓ |
@@ -109,7 +118,7 @@ The plugin is covered by its [End User License Agreement](EULA.md).
 
 [Open an issue](https://github.com/vkomolaev/mdx-editor/issues/new/choose) and include:
 
-- your WebStorm, Node.js and plugin versions
+- your IDE, Node.js and plugin versions
 - the framework and its version
 - a small `.mdx` example that shows the problem
 
