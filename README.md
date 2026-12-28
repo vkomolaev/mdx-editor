@@ -59,11 +59,11 @@ The first plan is {items[0].nmae}.
 
 ## Getting started
 
-1. In **Settings | Plugins**, disable JetBrains' official MDX plugin if you have it.
-2. Install [MDX Editor](https://plugins.jetbrains.com/plugin/37753-mdx-editor) from the **Marketplace** tab and restart the IDE.
-3. Open an `.mdx` file and trust the project when asked.
-4. For the preview, choose **Editor and Preview** in the top-right corner of the editor.
-5. Save the file to update the page in the preview.
+1. Install [MDX Editor](https://plugins.jetbrains.com/plugin/37753-mdx-editor) from the **Marketplace** tab. If you have JetBrains' official MDX plugin, disable it in **Settings | Plugins**. Restart the IDE.
+2. Open an `.mdx` file and trust the project when asked. If you see **Activate…** above the editor, click it to start the 7-day free trial of import and type checks, completion, go to definition and the real page preview.
+3. Choose **Editor and Preview** in the top-right corner of the editor to see your real Docusaurus, Next.js or Astro page. The plugin uses your running dev server or starts one. Save the file to update the page.
+
+**Custom server address or start command:** **Settings | Languages & Frameworks | MDX**.
 
 ### "Plugin error" after installation
 
