@@ -2,7 +2,7 @@
 
 ## 1.0.3: preview pages with `[locale]` and `[slug]`, and docs next to your site
 
-*December 2026*
+*December 29, 2026*
 
 ![Typing a page address and switching the language of the page](screenshots/page-address.gif)
 
