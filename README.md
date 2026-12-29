@@ -8,6 +8,14 @@ Highlighting, formatting and a simple Markdown preview are free. Checks, complet
 
 ![The real site page next to the MDX code](screenshots/2-preview.png)
 
+## What's new in 1.0.3
+
+Preview Next.js and Astro pages with `[locale]` and `[slug]`: type the real address and see the page.
+
+![Typing a page address and switching the language of the page](screenshots/page-address.gif)
+
+Also new: docs next to your Docusaurus site, checks inside quotes, and tested on Windows. **[See all changes with screenshots](WHATS_NEW.md)**
+
 > [!NOTE]
 > This repository is for documentation and bug reports. It does not contain the plugin's source code. Found a bug? [Open an issue](https://github.com/vkomolaev/mdx-editor/issues/new/choose).
 
@@ -51,7 +59,7 @@ The first plan is {items[0].nmae}.
 
 ## Requirements
 
-- WebStorm 2026.3 or newer, or another JetBrains IDE 2026.3+ with the JavaScript and Node.js plugins (except Rider). Tested in WebStorm and IntelliJ IDEA.
+- WebStorm 2026.3 or newer, or another JetBrains IDE 2026.3+ with the JavaScript and Node.js plugins (except Rider). Tested in WebStorm and IntelliJ IDEA on macOS, and in WebStorm on Windows. On Linux, only automated tests were run.
 - Node.js 22 or newer, installed locally. Node.js in WSL or Docker is not supported.
 
 > [!IMPORTANT]
