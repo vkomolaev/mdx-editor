@@ -1,5 +1,13 @@
 # What's new in MDX Editor
 
+## 1.0.4: a more stable editor
+
+*December 30, 2026*
+
+**Fixed a serious IDE error.** While checks were running, the IDE could get stuck in an endless loop looking for a way to optimize imports in an `.mdx` file and report a `StackOverflowError`. This no longer happens.
+
+We recommend this update to everyone who uses 1.0.3 or 1.0.2.
+
 ## 1.0.3: preview pages with `[locale]` and `[slug]`, and docs next to your site
 
 *December 29, 2026*
