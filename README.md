@@ -145,6 +145,10 @@ The plugin is covered by its [End User License Agreement](EULA.md).
 
 Issues are public, so please remove private code.
 
----
+## More plugins
 
-Also by the same author: [Shader Web for WebStorm](https://github.com/vkomolaev/shader-web)
+Working with shaders too? See the other plugins by the same author:
+
+- **[Shader Web](https://github.com/vkomolaev/shader-web)**: GLSL for WebGL, three.js and React Three Fiber
+- **[WGSL Lab](https://github.com/vkomolaev/wgsl-lab)**: WGSL fragment and compute shaders for WebGPU
+- **[SkSL Lab](https://github.com/vkomolaev/sksl-lab)**: AGSL and SkSL for Jetpack Compose and React Native Skia
