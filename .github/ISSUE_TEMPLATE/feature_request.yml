@@ -1,0 +1,24 @@
+name: Idea or feedback
+description: Suggest an improvement or tell what you think
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to change or add?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: MDX example, if it helps
+      render: mdx
+    validations:
+      required: false
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Private code
+      options:
+        - label: This issue is public. I removed private code from it.
+          required: true

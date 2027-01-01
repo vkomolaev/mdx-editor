@@ -17,7 +17,7 @@ Preview Next.js and Astro pages with `[locale]` and `[slug]`: type the real addr
 Also new: docs next to your Docusaurus site, checks inside quotes, and tested on Windows. **[See all changes with screenshots](WHATS_NEW.md)**
 
 > [!NOTE]
-> This repository is for documentation and bug reports. It does not contain the plugin's source code. Found a bug? [Open an issue](https://github.com/vkomolaev/mdx-editor/issues/new/choose).
+> This repository is for documentation and bug reports. It does not contain the plugin's source code. Found a bug or have an idea? [Open an issue](https://github.com/vkomolaev/mdx-editor/issues/new/choose).
 
 ## Features
 
@@ -135,9 +135,9 @@ MDX Editor is free to install. Some features need a paid license:
 
 The plugin is covered by its [End User License Agreement](EULA.md).
 
-## Report a problem
+## Report a problem or suggest an idea
 
-[Open an issue](https://github.com/vkomolaev/mdx-editor/issues/new/choose) and include:
+[Open an issue](https://github.com/vkomolaev/mdx-editor/issues/new/choose). For a bug, include:
 
 - your IDE, Node.js and plugin versions
 - the framework and its version

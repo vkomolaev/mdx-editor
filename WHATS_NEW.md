@@ -76,4 +76,4 @@ First release: highlighting, import, type and syntax checks, completion, go to d
 
 ---
 
-[Install from JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37753-mdx-editor) · [Report a problem or suggest an idea](https://github.com/vkomolaev/mdx-editor/issues)
+[Install from JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37753-mdx-editor) · [Report a problem or suggest an idea](https://github.com/vkomolaev/mdx-editor/issues/new/choose)
